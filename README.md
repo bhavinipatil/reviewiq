@@ -11,7 +11,7 @@ Q: Is it worth the price?
 Price and value: mixed. 84 reviewers praise it and 72 complain, out of 178 who mention it.
 Weighted by helpful votes, recency and verified purchases, 60% of opinions are positive.
    "The water tastes good and saves time and money vs. getting plastic water bottles all the time." [1]
-   Other side: "These are terribly expensive." [3]
+   Other side: "These are terribly expensive." [2]
 ```
 
 ## Features
@@ -35,7 +35,7 @@ A DeBERTa-v3-base model fine-tuned on 14k review sentences labelled by a local Q
 | Qwen2.5-7B-Instruct (teacher, 3 votes) | 73.3% (69.1–78.2) | 81.2% |
 | **DeBERTa-v3-base (used)** | **73.2% (68.1–77.7)** | 78.6% |
 
-The fine-tuned model matches its teacher's accuracy while running locally with no API cost. It tagged all 137k reviews in 89 minutes on a CPU. Full reports: [`results/tagger_vs_llm.md`](results/tagger_vs_llm.md), [`results/tagger_comparison.md`](results/tagger_comparison.md).
+The fine-tuned model matches its teacher's accuracy while running locally with no API cost. It tagged all 137k reviews in 89 minutes on a CPU. Full reports: [`results/tagger_vs_llm.md`](results/tagger_vs_llm.md) (teacher vs final model), [`results/tagger_comparison.md`](results/tagger_comparison.md) (baseline and DistilBERT), [`results/tagger_comparison4.md`](results/tagger_comparison4.md) (final model).
 
 ### Recommendation agent
 
