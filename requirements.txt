@@ -1,0 +1,9 @@
+numpy>=1.24
+scikit-learn>=1.3
+fastapi>=0.110
+uvicorn>=0.27
+streamlit>=1.30
+pytest>=7.4
+# used only by the API test: newer Starlette needs httpx2, older versions need httpx
+httpx
+httpx2

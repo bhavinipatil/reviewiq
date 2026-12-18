@@ -1,0 +1,34 @@
+{"prev_topics": ["installation"], "q": "Why?", "other_product": false, "topics": ["installation"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["installation"], "q": "Any complaints?", "other_product": false, "topics": ["installation"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["installation"], "q": "Tell me more", "other_product": false, "topics": ["installation"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["price_value"], "q": "Really?", "other_product": false, "topics": ["price_value"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["durability"], "q": "Why do people say that?", "other_product": false, "topics": ["durability"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["noise"], "q": "And?", "other_product": false, "topics": ["noise"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["fit_size"], "q": "Any problems?", "other_product": false, "topics": ["fit_size"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["shipping"], "q": "What else?", "other_product": false, "topics": ["shipping"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["waterproof"], "q": "Is that true?", "other_product": false, "topics": ["waterproof"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["performance"], "q": "Explain", "other_product": false, "topics": ["performance"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["cleaning"], "q": "More?", "other_product": false, "topics": ["cleaning"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["heat"], "q": "How come?", "other_product": false, "topics": ["heat"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["installation"], "q": "What about the price?", "other_product": false, "topics": ["price_value"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["installation"], "q": "And durability?", "other_product": false, "topics": ["durability"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["price_value"], "q": "Is it easy to install?", "other_product": false, "topics": ["installation"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["fit_size"], "q": "Does it leak?", "other_product": false, "topics": ["waterproof"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["noise"], "q": "How is the design?", "other_product": false, "topics": ["design"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["durability"], "q": "Is shipping fast?", "other_product": false, "topics": ["shipping"], "kind": "opinion", "split": "dev"}
+{"prev_topics": ["installation"], "q": "Is it worth the price?", "other_product": false, "topics": ["price_value"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["performance"], "q": "Is it noisy?", "other_product": false, "topics": ["noise"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["installation"], "q": "What do people complain about?", "other_product": false, "topics": [], "kind": "overview_neg", "split": "test"}
+{"prev_topics": ["price_value"], "q": "What do people like about it?", "other_product": false, "topics": [], "kind": "overview_pos", "split": "dev"}
+{"prev_topics": ["durability"], "q": "Does it come with a warranty?", "other_product": false, "topics": [], "kind": "detail", "split": "dev"}
+{"prev_topics": ["installation"], "q": "Should I buy it?", "other_product": false, "topics": [], "kind": "none", "split": "dev"}
+{"prev_topics": ["noise"], "q": "Who makes this?", "other_product": false, "topics": [], "kind": "none", "split": "dev"}
+{"prev_topics": ["shipping"], "q": "What are the main problems?", "other_product": false, "topics": [], "kind": "overview_neg", "split": "test"}
+{"prev_topics": ["installation"], "q": "Why?", "other_product": true, "topics": [], "kind": "none", "split": "test"}
+{"prev_topics": ["price_value"], "q": "Any complaints?", "other_product": true, "topics": [], "kind": "overview_neg", "split": "test"}
+{"prev_topics": ["durability"], "q": "How is the price?", "other_product": true, "topics": ["price_value"], "kind": "opinion", "split": "test"}
+{"prev_topics": ["fit_size"], "q": "Tell me more", "other_product": true, "topics": [], "kind": "none", "split": "test"}
+{"prev_topics": [], "q": "Why?", "other_product": false, "topics": [], "kind": "none", "split": "test"}
+{"prev_topics": [], "q": "Any complaints?", "other_product": false, "topics": [], "kind": "overview_neg", "split": "dev"}
+{"prev_topics": [], "q": "Is it durable?", "other_product": false, "topics": ["durability"], "kind": "opinion", "split": "dev"}
+{"prev_topics": [], "q": "Tell me more", "other_product": false, "topics": [], "kind": "none", "split": "test"}

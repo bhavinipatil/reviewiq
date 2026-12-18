@@ -1,0 +1,24 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - name: question routing eval (dev split must not regress)
+        run: python -m reviewqa eval-questions --split dev --followups data/followup_eval.jsonl --min-correct 0.75
+  stack:
+    runs-on: ubuntu-latest
+    needs: tests
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p index
+      - run: docker compose up -d --build
+      - run: bash deploy/smoke_test.sh
+      - if: failure()
+        run: docker compose logs --tail=200
+      - run: docker compose down -v

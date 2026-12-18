@@ -1,0 +1,9 @@
+# Real semantic embeddings (recommended for real data)
+sentence-transformers>=2.7
+# Real LLM providers (optional; the project runs without them)
+anthropic>=0.40
+openai>=1.40
+
+# Train and run the model-based tagger (CPU works; a GPU is much faster for training)
+torch
+transformers>=4.40

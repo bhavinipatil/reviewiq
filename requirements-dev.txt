@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=7.4
+fakeredis>=2.20
+qdrant-client>=1.10
+redis>=5.0
+prometheus-client>=0.20

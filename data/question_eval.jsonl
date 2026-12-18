@@ -1,0 +1,156 @@
+{"q": "How is the battery life?", "topics": ["battery"], "kind": "opinion", "split": "dev"}
+{"q": "Does the battery hold a charge?", "topics": ["battery"], "kind": "opinion", "split": "dev"}
+{"q": "How long does a charge last?", "topics": ["battery"], "kind": "opinion", "split": "dev"}
+{"q": "Does it die quickly?", "topics": ["battery"], "kind": "opinion", "split": "dev"}
+{"q": "Is charging slow?", "topics": ["battery"], "kind": "opinion", "split": "dev"}
+{"q": "Do people like the battery?", "topics": ["battery"], "kind": "opinion", "split": "test"}
+{"q": "Does it run out of power fast?", "topics": ["battery"], "kind": "opinion", "split": "test"}
+{"q": "Battery any good?", "topics": ["battery"], "kind": "opinion", "split": "test"}
+{"q": "Does it fit my fridge?", "topics": ["fit_size"], "kind": "opinion", "split": "test"}
+{"q": "Is the size right?", "topics": ["fit_size"], "kind": "opinion", "split": "test"}
+{"q": "Is it too big?", "topics": ["fit_size"], "kind": "opinion", "split": "dev"}
+{"q": "Is it too small for a dryer vent?", "topics": ["fit_size"], "kind": "opinion", "split": "dev"}
+{"q": "Is it a good fit?", "topics": ["fit_size"], "kind": "opinion", "split": "test"}
+{"q": "Does it match the original part dimensions?", "topics": ["fit_size"], "kind": "opinion", "split": "test"}
+{"q": "Is it compact?", "topics": ["fit_size"], "kind": "opinion", "split": "test"}
+{"q": "Will it fit?", "topics": ["fit_size"], "kind": "opinion", "split": "test"}
+{"q": "Is it durable?", "topics": ["durability"], "kind": "opinion", "split": "dev"}
+{"q": "How long does it last?", "topics": ["durability"], "kind": "opinion", "split": "test"}
+{"q": "Does it break easily?", "topics": ["durability"], "kind": "opinion", "split": "test"}
+{"q": "Is it well made?", "topics": ["durability"], "kind": "opinion", "split": "dev"}
+{"q": "Is the build quality good?", "topics": ["durability"], "kind": "opinion", "split": "dev"}
+{"q": "Does it hold up over time?", "topics": ["durability"], "kind": "opinion", "split": "dev"}
+{"q": "Is it sturdy?", "topics": ["durability"], "kind": "opinion", "split": "test"}
+{"q": "Did it stop working after a few months?", "topics": ["durability"], "kind": "opinion", "split": "test"}
+{"q": "Is it flimsy?", "topics": ["durability"], "kind": "opinion", "split": "test"}
+{"q": "Does it fall apart?", "topics": ["durability"], "kind": "opinion", "split": "dev"}
+{"q": "Is it worth the price?", "topics": ["price_value"], "kind": "opinion", "split": "test"}
+{"q": "Is it cheap?", "topics": ["price_value"], "kind": "opinion", "split": "dev"}
+{"q": "Is it overpriced?", "topics": ["price_value"], "kind": "opinion", "split": "test"}
+{"q": "Is it good value for money?", "topics": ["price_value"], "kind": "opinion", "split": "dev"}
+{"q": "Is it expensive?", "topics": ["price_value"], "kind": "opinion", "split": "dev"}
+{"q": "Is it a good deal?", "topics": ["price_value"], "kind": "opinion", "split": "test"}
+{"q": "Is it affordable?", "topics": ["price_value"], "kind": "opinion", "split": "dev"}
+{"q": "Is it worth buying?", "topics": ["price_value"], "kind": "opinion", "split": "dev"}
+{"q": "How is the sound quality?", "topics": ["sound"], "kind": "opinion", "split": "dev"}
+{"q": "Is the audio clear?", "topics": ["sound"], "kind": "opinion", "split": "dev"}
+{"q": "Is the speaker loud enough?", "topics": ["sound"], "kind": "opinion", "split": "dev"}
+{"q": "Does the alarm beep loudly?", "topics": ["sound"], "kind": "opinion", "split": "test"}
+{"q": "How is the volume?", "topics": ["sound"], "kind": "opinion", "split": "test"}
+{"q": "Is the bass good?", "topics": ["sound"], "kind": "opinion", "split": "test"}
+{"q": "Is the display easy to read?", "topics": ["screen"], "kind": "opinion", "split": "test"}
+{"q": "How is the screen?", "topics": ["screen"], "kind": "opinion", "split": "dev"}
+{"q": "Is the screen bright?", "topics": ["screen"], "kind": "opinion", "split": "dev"}
+{"q": "Can you read the digital readout?", "topics": ["screen"], "kind": "opinion", "split": "dev"}
+{"q": "Is the touchscreen responsive?", "topics": ["screen"], "kind": "opinion", "split": "dev"}
+{"q": "Is it noisy?", "topics": ["noise"], "kind": "opinion", "split": "dev"}
+{"q": "Is it quiet?", "topics": ["noise"], "kind": "opinion", "split": "test"}
+{"q": "Does it make a lot of noise?", "topics": ["noise"], "kind": "opinion", "split": "test"}
+{"q": "Is it loud when running?", "topics": ["noise"], "kind": "opinion", "split": "dev"}
+{"q": "Does it hum or rattle?", "topics": ["noise"], "kind": "opinion", "split": "dev"}
+{"q": "Does it vibrate?", "topics": ["noise"], "kind": "opinion", "split": "test"}
+{"q": "How loud is it?", "topics": ["noise"], "kind": "opinion", "split": "dev"}
+{"q": "Is it comfortable?", "topics": ["comfort"], "kind": "opinion", "split": "dev"}
+{"q": "Is the handle comfortable to hold?", "topics": ["comfort"], "kind": "opinion", "split": "test"}
+{"q": "Is it comfy?", "topics": ["comfort"], "kind": "opinion", "split": "test"}
+{"q": "Is it ergonomic?", "topics": ["comfort"], "kind": "opinion", "split": "dev"}
+{"q": "Is it easy to install?", "topics": ["installation"], "kind": "opinion", "split": "dev"}
+{"q": "How hard is the setup?", "topics": ["installation"], "kind": "opinion", "split": "dev"}
+{"q": "Are the instructions clear?", "topics": ["installation"], "kind": "opinion", "split": "test"}
+{"q": "Can I put it in myself?", "topics": ["installation"], "kind": "opinion", "split": "test"}
+{"q": "Is installation a pain?", "topics": ["installation"], "kind": "opinion", "split": "dev"}
+{"q": "Was it easy to replace the old one?", "topics": ["installation"], "kind": "opinion", "split": "test"}
+{"q": "Did it need a plumber?", "topics": ["installation"], "kind": "opinion", "split": "dev"}
+{"q": "How long does installation take?", "topics": ["installation"], "kind": "opinion", "split": "test"}
+{"q": "Is assembly difficult?", "topics": ["installation"], "kind": "opinion", "split": "dev"}
+{"q": "Does it work well?", "topics": ["performance"], "kind": "opinion", "split": "dev"}
+{"q": "Does the water taste good?", "topics": ["performance"], "kind": "opinion", "split": "dev"}
+{"q": "Does it filter well?", "topics": ["performance"], "kind": "opinion", "split": "dev"}
+{"q": "How well does it perform?", "topics": ["performance"], "kind": "opinion", "split": "test"}
+{"q": "Does it remove bad smells?", "topics": ["performance"], "kind": "opinion", "split": "test"}
+{"q": "Is it powerful?", "topics": ["performance"], "kind": "opinion", "split": "test"}
+{"q": "Does it make ice fast?", "topics": ["performance"], "kind": "opinion", "split": "test"}
+{"q": "Does it dry clothes properly?", "topics": ["performance"], "kind": "opinion", "split": "test"}
+{"q": "Does it do the job?", "topics": ["performance"], "kind": "opinion", "split": "test"}
+{"q": "Does the coffee taste good?", "topics": ["performance"], "kind": "opinion", "split": "test"}
+{"q": "Is the suction strong?", "topics": ["performance"], "kind": "opinion", "split": "test"}
+{"q": "How fast is shipping?", "topics": ["shipping"], "kind": "opinion", "split": "dev"}
+{"q": "Did it arrive on time?", "topics": ["shipping"], "kind": "opinion", "split": "dev"}
+{"q": "Was the packaging good?", "topics": ["shipping"], "kind": "opinion", "split": "dev"}
+{"q": "Did it arrive damaged?", "topics": ["shipping"], "kind": "opinion", "split": "test"}
+{"q": "How was the delivery?", "topics": ["shipping"], "kind": "opinion", "split": "test"}
+{"q": "Is it well packed?", "topics": ["shipping"], "kind": "opinion", "split": "test"}
+{"q": "Does it look nice?", "topics": ["design"], "kind": "opinion", "split": "test"}
+{"q": "How is the design?", "topics": ["design"], "kind": "opinion", "split": "dev"}
+{"q": "Is it stylish?", "topics": ["design"], "kind": "opinion", "split": "dev"}
+{"q": "Do people like the color?", "topics": ["design"], "kind": "opinion", "split": "dev"}
+{"q": "Is it ugly?", "topics": ["design"], "kind": "opinion", "split": "dev"}
+{"q": "How does it look in the kitchen?", "topics": ["design"], "kind": "opinion", "split": "test"}
+{"q": "Does it leak?", "topics": ["waterproof"], "kind": "opinion", "split": "dev"}
+{"q": "Is it waterproof?", "topics": ["waterproof"], "kind": "opinion", "split": "dev"}
+{"q": "Any leaking problems?", "topics": ["waterproof"], "kind": "opinion", "split": "dev"}
+{"q": "Does water drip from it?", "topics": ["waterproof"], "kind": "opinion", "split": "dev"}
+{"q": "Is it water resistant?", "topics": ["waterproof"], "kind": "opinion", "split": "dev"}
+{"q": "Does it seal properly without leaks?", "topics": ["waterproof"], "kind": "opinion", "split": "test"}
+{"q": "Is it easy to clean?", "topics": ["cleaning"], "kind": "opinion", "split": "dev"}
+{"q": "Is it dishwasher safe?", "topics": ["cleaning"], "kind": "opinion", "split": "dev"}
+{"q": "How hard is it to wash?", "topics": ["cleaning"], "kind": "opinion", "split": "test"}
+{"q": "Does it get dirty easily?", "topics": ["cleaning"], "kind": "opinion", "split": "dev"}
+{"q": "Is cleaning a hassle?", "topics": ["cleaning"], "kind": "opinion", "split": "test"}
+{"q": "Does it get hot?", "topics": ["heat"], "kind": "opinion", "split": "dev"}
+{"q": "Does it overheat?", "topics": ["heat"], "kind": "opinion", "split": "dev"}
+{"q": "Does it heat up quickly?", "topics": ["heat"], "kind": "opinion", "split": "test"}
+{"q": "Does it keep the temperature steady?", "topics": ["heat"], "kind": "opinion", "split": "test"}
+{"q": "Does it cool well?", "topics": ["heat"], "kind": "opinion", "split": "dev"}
+{"q": "Is the outside warm to touch?", "topics": ["heat"], "kind": "opinion", "split": "dev"}
+{"q": "Does it have Bluetooth?", "topics": ["connectivity"], "kind": "opinion", "split": "test"}
+{"q": "Does the wifi connect easily?", "topics": ["connectivity"], "kind": "opinion", "split": "dev"}
+{"q": "Does the app connection drop?", "topics": ["connectivity"], "kind": "opinion", "split": "test"}
+{"q": "Is pairing easy?", "topics": ["connectivity"], "kind": "opinion", "split": "test"}
+{"q": "Does it stay connected?", "topics": ["connectivity"], "kind": "opinion", "split": "test"}
+{"q": "Is it easy to install and does it leak?", "topics": ["installation", "waterproof"], "kind": "opinion", "split": "test"}
+{"q": "Is it cheap and durable?", "topics": ["price_value", "durability"], "kind": "opinion", "split": "test"}
+{"q": "How is the noise and the performance?", "topics": ["noise", "performance"], "kind": "opinion", "split": "dev"}
+{"q": "Does it fit and is shipping fast?", "topics": ["fit_size", "shipping"], "kind": "opinion", "split": "dev"}
+{"q": "Does it come with a warranty?", "topics": [], "kind": "detail", "split": "dev"}
+{"q": "How long is the power cord?", "topics": [], "kind": "detail", "split": "test"}
+{"q": "Is it compatible with model GSS25?", "topics": [], "kind": "detail", "split": "test"}
+{"q": "What size is the hose?", "topics": ["fit_size"], "kind": "detail", "split": "test"}
+{"q": "Does it include mounting screws?", "topics": [], "kind": "detail", "split": "test"}
+{"q": "How much does it weigh?", "topics": [], "kind": "detail", "split": "dev"}
+{"q": "Is it made in the USA?", "topics": [], "kind": "detail", "split": "test"}
+{"q": "Does it need an adapter?", "topics": [], "kind": "detail", "split": "test"}
+{"q": "How many filters come in the pack?", "topics": [], "kind": "detail", "split": "test"}
+{"q": "What material is it made of?", "topics": [], "kind": "detail", "split": "test"}
+{"q": "What do people complain about?", "topics": [], "kind": "overview_neg", "split": "test"}
+{"q": "What are the main problems?", "topics": [], "kind": "overview_neg", "split": "dev"}
+{"q": "Any issues with it?", "topics": [], "kind": "overview_neg", "split": "test"}
+{"q": "What are the downsides?", "topics": [], "kind": "overview_neg", "split": "dev"}
+{"q": "What are the cons?", "topics": [], "kind": "overview_neg", "split": "test"}
+{"q": "Why do people return it?", "topics": [], "kind": "overview_neg", "split": "test"}
+{"q": "What's wrong with it?", "topics": [], "kind": "overview_neg", "split": "test"}
+{"q": "What are the negatives?", "topics": [], "kind": "overview_neg", "split": "dev"}
+{"q": "What do people like about it?", "topics": [], "kind": "overview_pos", "split": "dev"}
+{"q": "What are the pros?", "topics": [], "kind": "overview_pos", "split": "dev"}
+{"q": "What do reviewers praise?", "topics": [], "kind": "overview_pos", "split": "dev"}
+{"q": "What's good about it?", "topics": [], "kind": "overview_pos", "split": "test"}
+{"q": "Why do people love it?", "topics": [], "kind": "overview_pos", "split": "dev"}
+{"q": "What are its strengths?", "topics": [], "kind": "overview_pos", "split": "test"}
+{"q": "Is it bad?", "topics": [], "kind": "none", "split": "dev"}
+{"q": "Should I buy it?", "topics": [], "kind": "none", "split": "test"}
+{"q": "Is it good?", "topics": [], "kind": "none", "split": "dev"}
+{"q": "Would you recommend it?", "topics": [], "kind": "none", "split": "test"}
+{"q": "Is it genuine or a fake?", "topics": [], "kind": "none", "split": "test"}
+{"q": "Tell me about it", "topics": [], "kind": "none", "split": "dev"}
+{"q": "Is this the real GE part?", "topics": [], "kind": "none", "split": "test"}
+{"q": "Who makes it?", "topics": [], "kind": "none", "split": "dev"}
+{"q": "Does it look like the picture?", "topics": [], "kind": "none", "split": "dev", "added": "after review, round 2"}
+{"q": "Is it the best filter?", "topics": [], "kind": "none", "split": "dev", "added": "after review, round 2"}
+{"q": "Would I like it?", "topics": [], "kind": "none", "split": "dev", "added": "after review, round 2"}
+{"q": "Any issues with the water flow?", "topics": [], "kind": "detail", "split": "dev", "added": "after review, round 2"}
+{"q": "Does the light reset issue happen?", "topics": [], "kind": "detail", "split": "dev", "added": "after review, round 2"}
+{"q": "What are the pros and cons?", "topics": [], "kind": "overview_both", "split": "dev", "added": "after review, round 2"}
+{"q": "Is it likely to arrive damaged?", "topics": ["shipping"], "kind": "opinion", "split": "dev", "added": "after review, round 2"}
+{"q": "Is the problem with the filter light common?", "topics": [], "kind": "detail", "split": "dev", "added": "after review, round 2"}
+{"q": "What do customers love about it?", "topics": [], "kind": "overview_pos", "split": "dev", "added": "after review, round 2"}
+{"q": "What do most people complain about?", "topics": [], "kind": "overview_neg", "split": "dev", "added": "after review, round 2"}

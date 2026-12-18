@@ -1,0 +1,17 @@
+{
+  "_note": "EDIT THIS FILE. Prices and model names change often. The numbers below are PLACEHOLDERS for testing the cost logic, not a current price list. Check each provider's pricing page and model list before you quote any cost number.",
+  "tiers": {
+    "small": [
+      {"provider": "anthropic", "model": "claude-haiku-5-5", "in_per_mtok": 1.0, "out_per_mtok": 5.0},
+      {"provider": "openai", "model": "gpt-5-mini", "in_per_mtok": 0.25, "out_per_mtok": 2.0}
+    ],
+    "large": [
+      {"provider": "anthropic", "model": "claude-sonnet-5-5", "in_per_mtok": 3.0, "out_per_mtok": 15.0},
+      {"provider": "openai", "model": "gpt-5", "in_per_mtok": 1.25, "out_per_mtok": 10.0}
+    ]
+  },
+  "sim": {
+    "small": {"model": "sim-small", "in_per_mtok": 0.25, "out_per_mtok": 1.25},
+    "large": {"model": "sim-large", "in_per_mtok": 3.0, "out_per_mtok": 15.0}
+  }
+}

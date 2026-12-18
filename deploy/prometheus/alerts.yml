@@ -1,0 +1,20 @@
+groups:
+  - name: reviewqa
+    rules:
+      - alert: HighP95Latency
+        expr: histogram_quantile(0.95, sum(rate(reviewqa_request_latency_seconds_bucket[5m])) by (le)) > 1
+        for: 5m
+        annotations: {summary: "p95 /ask latency above 1 s"}
+      - alert: UngroundedAnswer
+        expr: increase(reviewqa_ungrounded_total[10m]) > 0
+        annotations: {summary: "An answer contained a quote that failed verification"}
+      - alert: HighFallbackRate
+        expr: rate(reviewqa_llm_fallback_total[10m]) / clamp_min(rate(reviewqa_requests_total[10m]), 1e-9) > 0.2
+        for: 10m
+        annotations: {summary: "More than 20% of answers needed a fallback LLM provider"}
+      - alert: BackendErrors
+        expr: increase(reviewqa_cache_errors[5m]) > 0 or increase(reviewqa_vector_db_errors[5m]) > 0
+        annotations: {summary: "Redis or Qdrant errors (requests are being served from memory)"}
+      - alert: ServerErrors
+        expr: increase(reviewqa_http_errors_total{status=~"5.."}[5m]) > 0
+        annotations: {summary: "API returned 5xx errors"}

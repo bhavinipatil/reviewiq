@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.pyc
+data/*
+!data/question_eval.jsonl
+!data/gold.jsonl
+!data/dev.jsonl
+!data/followup_eval.jsonl
+index/
+*.db
+*.db-journal
+.env
+.pytest_cache/
+
+# server-specific paths
+env_server.sh
+.cache/
+tmp/
+*.log
+models/
+
+# local-only: server run scripts and scratch outputs (never uploaded)
+run_after.sh
+run_night2.sh
+run_night3.sh
+test_run.sh
+test_*.txt
+q_*.txt
+env_laptop.ps1

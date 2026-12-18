@@ -1,0 +1,88 @@
+# Full stack:  docker compose up --build
+#   API      http://localhost:8000/docs        UI        http://localhost:8501
+#   Grafana  http://localhost:3000 (admin/admin) Prometheus http://localhost:9090
+# Put your built index at ./index/index.pkl. Without it the API runs on synthetic demo data.
+services:
+  api:
+    build: .
+    image: rq-lab-app:latest
+    environment:
+      REVIEWQA_INDEX: /app/index/index.pkl
+      REVIEWQA_EMBEDDER: ${REVIEWQA_EMBEDDER:-hash}
+      REVIEWQA_QDRANT: http://qdrant:6333
+      REVIEWQA_REDIS_URL: redis://redis:6379/0
+      REVIEWQA_METRICS: /app/state/metrics.db
+      REVIEWQA_QUESTION_TAGGER: ${REVIEWQA_QUESTION_TAGGER:-hf:/app/models/tagger_base}
+      REVIEWQA_META: /app/data/Appliances_meta.jsonl     # product types: 'help me decide' compares same-type products
+      GROQ_API_KEY: ${GROQ_API_KEY:-}                    # optional free LLM for 'help me decide' (see README)
+      REVIEWQA_LLM_BASE_URL: ${REVIEWQA_LLM_BASE_URL:-}
+      REVIEWQA_LLM_MODEL: ${REVIEWQA_LLM_MODEL:-}
+    volumes:
+      - ./index:/app/index:ro
+      - ./models:/app/models:ro
+      - ./data:/app/data:ro                # eval files (question set, dev/gold labels) for docker compose exec
+      - ./results:/app/results             # audit/eval reports are written here (visible on the host)
+      - hf_cache:/app/.cache
+    ports: ["8000:8000"]
+    depends_on:
+      qdrant: {condition: service_started}
+      redis: {condition: service_healthy}
+
+  ui:
+    image: rq-lab-app:latest            # same image as the API: built once, not twice
+    pull_policy: never
+    command: ["streamlit", "run", "streamlit_app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    environment:
+      REVIEWQA_INDEX: /app/index/index.pkl
+      REVIEWQA_QDRANT: http://qdrant:6333
+      REVIEWQA_REDIS_URL: redis://redis:6379/0
+      REVIEWQA_META: /app/data/Appliances_meta.jsonl
+      REVIEWQA_METRICS: /app/state/ui_metrics.db
+      REVIEWQA_QUESTION_TAGGER: ${REVIEWQA_QUESTION_TAGGER:-hf:/app/models/tagger_base}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      REVIEWQA_LLM_BASE_URL: ${REVIEWQA_LLM_BASE_URL:-}
+      REVIEWQA_LLM_MODEL: ${REVIEWQA_LLM_MODEL:-}
+    volumes:
+      - ./index:/app/index:ro
+      - ./models:/app/models:ro
+      - ./data:/app/data:ro
+      - hf_cache:/app/.cache
+    ports: ["8501:8501"]
+    healthcheck: {disable: true}
+    depends_on:
+      api: {condition: service_healthy}   # API fills Qdrant first; the UI then reuses the same collection
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    volumes: [qdrant_data:/qdrant/storage]
+    ports: ["6333:6333"]
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru", "--save", ""]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 10
+
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    volumes:
+      - ./deploy/prometheus:/etc/prometheus:ro
+    ports: ["9090:9090"]
+    depends_on: [api]
+
+  grafana:
+    image: grafana/grafana:11.2.0
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+    volumes:
+      - ./deploy/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./deploy/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ["3000:3000"]
+    depends_on: [prometheus]
+
+volumes:
+  qdrant_data:
+  hf_cache:

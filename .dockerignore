@@ -1,0 +1,15 @@
+.venv
+.cache
+tmp
+index
+models
+data
+!data/question_eval.jsonl
+results
+tests
+*.log
+*.db
+__pycache__
+.pytest_cache
+.git
+env_server.sh
